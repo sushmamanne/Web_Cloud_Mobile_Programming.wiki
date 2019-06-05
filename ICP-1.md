@@ -1,4 +1,4 @@
-# ICP 1
+
 ## Objective:
  To know the basic programming elements required like HTML and CSS and also to do installations required for the course like Github account creation and Webstorm insatllation.
 
