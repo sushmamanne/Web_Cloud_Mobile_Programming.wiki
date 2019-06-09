@@ -33,7 +33,4 @@ In this task we made the page responsive and made some changes to the given code
 ![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/ICP2/Documentation/calc.op.JPG?raw=true)
 
 
-# Conclusion: 
-
-Created a responsive web page by following the given instructions and also made the calculator page responsive and also made some changes to it like changing its background color and size etc. 
 
