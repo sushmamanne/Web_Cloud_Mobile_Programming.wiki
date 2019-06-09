@@ -1,11 +1,11 @@
 
 ## Objective:
- To know the basic programming elements required like HTML and CSS and also to do installations required for the course like Github account creation and Webstorm insatllation.
+ To know the basic programming elements required like HTML and CSS and also to do installations required for the course like Github account creation and Webstorm installation.
 
 ## Workflow:
 ### Github repository creation:
 There are 2 ways to create a repository in github using desktop app or by creating it remotely first and then cloning it to local machine. I have first created a repository in local machine first and then published it to remote machine. The process is as follows:
-First clicked on the add and then on create new repository in github desktop app and then gave the name name of the repository and clicked on  create repository as shown below.
+First clicked on the add and then on create new repository in github desktop app and then gave the name of the repository and clicked on  create repository as shown below.
 
 ![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/ICP1/Documentation/Part1/Capture1.JPG?raw=true)
 
