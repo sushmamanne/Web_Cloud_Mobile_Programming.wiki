@@ -1,50 +1,55 @@
-Web/Cloud/Mobile Programming Lab 1 Report
+# Web/Cloud/Mobile Programming Lab 1 Report
 
-Team Id: 4
+## Team Id: 4
 
-Member 1: Name: Sushma Manne         Class ID:10
-Member 2: Name: Naveena Madepally    Class ID:8
-Member 3: Name: Sri Vidya Varanasi   Class ID:19
+## Member 1: Name: Sushma Manne         Class ID:10
 
-Youtube Link:  https://youtu.be/_BPho7D5Q3E
+## Member 2: Name: Naveena Madepally    Class ID:8
 
-Github Source Link:  https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/tree/master/Web_Cloud/Lab1
+## Member 3: Name: Sri Vidya Varanasi   Class ID:19
 
-Contribution:
+## Youtube Link:  https://youtu.be/_BPho7D5Q3E
+
+## Github Source Link:  https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/tree/master/Web_Cloud/Lab1
+
+## Contribution:
+
 Task 1: Sri Vidya Varanasi
 
 Task 2: Sushma Manne
 
 Task 3: Naveena Madepally
 
-Introduction: 
+## Introduction: 
 
 This assignment is to get familiar with the basic concepts of Web Programming like HTML, CSS, JavaScript and Angular JS.
 
-Objective:
+## Objective:
+
 The main objective of this lab is to:
 Develop a Multi-Page Responsive Website - MOOC Web Application.
 Develop Snake Game in Angular.
 Develop Google Search Knowledge Graph.
 
-Languages Used:
+## Languages Used:
+
 Javascript, HTML, CSS, Bootstrap, Jquery,Angular JS.
 
-Design and Implementation:
+## Design and Implementation:
 
-Task 1:
+## Task 1:
+
 For this task we have created a responsive website for MOOC learning which contains the user profile, courses taken by user and courses offered to the user.
 
-Approach:
+### Approach:
 
 First we have created a home page which displays the menu of courses. Then we have created different web pages for different courses and added a user profile page. We have also added a contact us page. And finally made the web page responsive.
 
-Work Flow:
+### Work Flow:
 
 The source Code for the home page of MOOC is as follows:
 
-![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/Lab1/Documentation/MOOC/1.JPG?
-raw=true)
+![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/Lab1/Documentation/MOOC/1.JPG?raw=true)
 
 The home page also contains the glimpse of courses we offer and the code for that is as follows:
 
@@ -111,19 +116,21 @@ So finally We have created a web page that render the above details in different
 
 ![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/Lab1/Documentation/MOOC/op_9.JPG?raw=true)
 
-Conclusion:
+## Conclusion:
 
 Got to learn how to create a multi page responsive web page by creating a MOOC web application which displays the courses offered details and the user details.
 
 
-Task 2:
+## Task 2:
+
 To develop a snake game in Angular JS.
 
-Approach:
+### Approach:
 
 For this task we have developed a snake game in Angular JS. We have created a function to note the current score and best score for the game. Also we have set the speed of the snake run. And we have created a function to set the colors for the canvas, snake and fruit.
 
-Work Flow:
+### Work Flow:
+
 The source code for this game is as follows:
 
 HTML Code:
@@ -146,21 +153,20 @@ Output:
 
 ![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/Lab1/Documentation/Snake_Game/op_2.JPG?raw=true)
 
-Conclusion:
+## Conclusion:
+
 Got to learn how to develop a game in angular js and got an experience in developing the user interface more attractively.
 
 
-
-
-Task 3:
+## Task 3:
 
 Google Search Knowledge Graph.
 
-Approach:
+### Approach:
 
 For the task 3 created an API key for the google API . Created a search function to search any item and the that item will be passed to the gkg API along with the key. And then Http request is sent. Then the response is displayed back on the screen.
 
-Work Flow:
+### Work Flow:
 
 The source code for the knowledge graph is as follows:
 
@@ -184,5 +190,6 @@ We can also get the related things and companies regarding the item we searched 
 
 ![](https://github.com/sushmamanne/Web_Cloud_Mobile_Programming/blob/master/Web_Cloud/Lab1/Documentation/Google_Knowledge_Graph/1.3.JPG?raw=true)
 
-Conclusion:
+## Conclusion:
+
 Got to learn how to use the API and get the results as required and also got to learn about the user interface concepts.
